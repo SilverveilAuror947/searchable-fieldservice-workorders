@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "searchable-fieldservice-workorders"
+version = "0.1.0"
+dependencies = ["openai", "pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
